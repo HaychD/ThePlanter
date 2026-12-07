@@ -2,6 +2,8 @@
 
 Is a tool created by myself for an online multiplayer virtual world MMO game called BinWeevils. You could essentially call it a generator for leveling up and earning the in-game currency called Mulch however, it would take some time in order to actually earn anything from it.
 
+**DOES NOT WORK ON BWR (BIN WEEVILS REWRITTEN)**
+
 # Objective
 
 ThePlanter tool allows a player to earn lots of Mulch and Xp over a course of time. It does this by exploiting the games garden shop into purchasing a specific plant, called the Bling Tree, without the loss of any Mulch (so getting the plant for free).
